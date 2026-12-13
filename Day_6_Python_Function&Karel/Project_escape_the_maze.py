@@ -4,7 +4,10 @@
 # def turn_right():
 #     for j in range(3):
 #         turn_left()
-    
+
+# while front_is_clear():
+#     move()
+# turn_left()
 
 # while not at_goal():
 #     if right_is_clear():
@@ -12,11 +15,6 @@
 #         move()
 #     elif front_is_clear():
 #         move()
-#     elif wall_on_right():
-#         if front_is_clear():
-#             move()
-#         else:
-#             turn_right()
 #     else:
 #         turn_left()
 
