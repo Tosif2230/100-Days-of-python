@@ -1,4 +1,4 @@
-import Day_8_Function_perameters_caeser_cipher.Project_Ceaser_Cipher.art as art
+import art
 
 print(art.logo)
 
